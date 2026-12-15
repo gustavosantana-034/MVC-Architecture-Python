@@ -1,0 +1,8 @@
+astroid==4.4.1
+dill==0.4.1
+isort==9.0.2
+mccabe==0.7.0
+mypy_extensions==1.2.0
+platformdirs==4.15.1
+pylint==4.2.0
+tomlkit==0.15.3
