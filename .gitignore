@@ -36,3 +36,5 @@ htmlcov/
 .DS_Store
 backup-storage.db
 storage.db
+cache.py
+case.py
